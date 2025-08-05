@@ -1,0 +1,8 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="16" fill="#4285f4"/>
+  <path d="M32 32 L96 32 L96 40 L32 40 Z" fill="white"/>
+  <path d="M40 48 L88 48 L88 56 L40 56 Z" fill="white"/>
+  <path d="M48 64 L80 64 L80 72 L48 72 Z" fill="white"/>
+  <path d="M56 80 L72 80 L72 88 L56 88 Z" fill="white"/>
+  <text x="20" y="110" font-family="monospace" font-size="16" fill="white" font-weight="bold">XPath</text>
+</svg>
